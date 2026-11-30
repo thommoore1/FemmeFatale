@@ -22,7 +22,8 @@ namespace FemmeFatale
             
             if (solutionItem.GetComponent<Item>().itemName == selectedItem.GetComponent<Item>().itemName)
             {
-                Destroy(selectedItem);
+                GetComponent<MapDoor>().SetOpen(true);
+                Destroy(selectedItem); 
                 Destroy(this.gameObject);
             }
             else
