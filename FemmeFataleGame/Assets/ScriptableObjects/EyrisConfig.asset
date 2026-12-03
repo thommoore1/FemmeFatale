@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 558f7fc19f2a7485bb1f0fd77aa87e15, type: 3}
   m_Name: EyrisConfig
   m_EditorClassIdentifier: Assembly-CSharp::FemmeFatale.MonsterConfig
+  monsterName: Eyeris
   patrolSpeed: 2
   chaseSpeed: 3.5
-  visionRange: 6
+  visionRange: 5
   visionAngle: 90
   searchDuration: 3
