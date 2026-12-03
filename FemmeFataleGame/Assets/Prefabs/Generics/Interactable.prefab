@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1784249379940800000}
   - component: {fileID: 5926230192050198993}
   - component: {fileID: 107881283750782541}
+  - component: {fileID: -5482039746502069083}
   - component: {fileID: 1759458595674787528}
   m_Layer: 11
   m_Name: Interactable
@@ -140,6 +141,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.89, y: 6.92}
   m_EdgeRadius: 0
+--- !u!114 &-5482039746502069083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6972722216838566699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03531ac62e554708b3dd2d10314e33d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapDoor
+  startsOpen: 0
 --- !u!114 &1759458595674787528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -153,3 +167,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleElement
   solutionItem: {fileID: 6062677310912817994, guid: 60fe1c6f1a7d9444dad6fa58796de79a, type: 3}
+  feedbackText: {fileID: 0}

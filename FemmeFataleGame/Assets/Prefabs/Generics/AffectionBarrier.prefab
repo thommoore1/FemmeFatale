@@ -93,7 +93,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AffectionBarrierHintText
   feedbackText: {fileID: 0}
   hintDestroyText: This door seems too strong to destroy alone. I bet I could break it open with someone's help...
-  hintFailedOpenText: 
 --- !u!1 &9189101782082738113
 GameObject:
   m_ObjectHideFlags: 0
@@ -105,6 +104,7 @@ GameObject:
   - component: {fileID: 2000122718341086667}
   - component: {fileID: 3124358202113254606}
   - component: {fileID: 2392834760764549505}
+  - component: {fileID: -5790541753393709092}
   - component: {fileID: 8477200166111257933}
   - component: {fileID: -4536808833216330959}
   m_Layer: 13
@@ -236,6 +236,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.89, y: 6.92}
   m_EdgeRadius: 0
+--- !u!114 &-5790541753393709092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9189101782082738113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03531ac62e554708b3dd2d10314e33d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapDoor
+  startsOpen: 0
 --- !u!114 &8477200166111257933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -253,9 +266,11 @@ MonoBehaviour:
   loader: {fileID: 11400000, guid: 1b0c896fb3be4c74eb04f1c38bfda2f4, type: 2}
   monsterAffection: {fileID: 0}
   feedbackText: {fileID: 0}
+  failedToOpenHint: 
   affectionNumber: 50
   wantsLowAffection: 1
   saveLoad: {fileID: 0}
+  HintText: {fileID: 0}
 --- !u!114 &-4536808833216330959
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -269,5 +284,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FemmeFatale.Save.SaveableEntity
   id: 
-  prefabId: 
+  prefabId: 931304e3cabba1a4d8ba3dcde3d83fe5
   destroyIfMissingFromSave: 1
