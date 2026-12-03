@@ -15,6 +15,6 @@ MonoBehaviour:
   monsterName: Bramble
   patrolSpeed: 1.5
   chaseSpeed: 2.5
-  visionRange: 10
+  visionRange: 7
   visionAngle: 365
   searchDuration: 3

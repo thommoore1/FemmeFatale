@@ -26,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level1_PlayTest_4CharlotteMap.unity
     guid: 4e9b080910017a64c9b7d1ea975f6897
+  - enabled: 1
+    path: Assets/Scenes/Level1_PlayTest_5CharlotteMap.unity
+    guid: 05da5fb5d9d5b174dbf52521a49bf6ea
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 7bf9daaf26c8e4c25b9d54496503e7f7, type: 3}
