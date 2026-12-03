@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 5881188698308525237}
   - component: {fileID: -6172173044936596183}
   - component: {fileID: 7166165165059543708}
+  - component: {fileID: 431416918869565313}
   m_Layer: 10
   m_Name: Item
   m_TagString: Item
@@ -218,3 +219,17 @@ MonoBehaviour:
   id: 
   prefabId: fa180ee939cf241f989ba8e63eab98cc
   destroyIfMissingFromSave: 1
+--- !u!114 &431416918869565313
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6062677310912817994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784776740863f43019f7f7badd981ab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapItem
+  mapColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  mapIcon: {fileID: 0}

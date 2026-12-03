@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 9207478460954383563}
   - component: {fileID: 444288319344714271}
   - component: {fileID: 2244659564122826648}
+  - component: {fileID: -8914775782872239344}
   m_Layer: 10
   m_Name: Gift
   m_TagString: Item
@@ -234,3 +235,17 @@ MonoBehaviour:
   likedByEyeris: 0
   likedByBramble: 1
   likedByFinnigan: 2
+--- !u!114 &-8914775782872239344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681966688253307043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784776740863f43019f7f7badd981ab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapItem
+  mapColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  mapIcon: {fileID: 0}
